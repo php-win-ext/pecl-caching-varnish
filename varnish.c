@@ -247,7 +247,11 @@ zend_declare_class_constant_long(VarnishLog_ce, "TAG_"#foo, strlen("TAG_"#foo), 
 	/* Init exceptions */
 	INIT_CLASS_ENTRY(ce, "VarnishException", NULL);
 #if PHP_MAJOR_VERSION >= 7
+#if PHP_VERSION_ID < 80500
 	VarnishException_ce = zend_register_internal_class_ex(&ce, zend_exception_get_default());
+#else
+	VarnishException_ce = zend_register_internal_class_ex(&ce, zend_ce_exception);
+#endif
 #else
 	VarnishException_ce = zend_register_internal_class_ex(
 		&ce, NULL, "exception" TSRMLS_CC
