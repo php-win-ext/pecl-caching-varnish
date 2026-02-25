@@ -1,0 +1,17 @@
+{
+    "name": "php-win-ext/varnish",
+    "type": "php-ext",
+    "license": [
+        "PHP-3.01"
+    ],
+    "authors": [
+        {
+            "name": "Anatol Belski",
+            "email": "ab@php.net"
+        }
+    ],
+    "require": {
+        "php": ">= 8.0.0"
+    },
+    "description": "Varnish Cache is an open source, state of the art web application accelerator. The extension makes it possible to interact with a running varnish instance through TCP socket or shared memory."
+}
