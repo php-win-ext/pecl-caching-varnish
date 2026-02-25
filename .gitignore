@@ -1,0 +1,15 @@
+/config.h
+/config.h.in
+/config.log
+/config.nice
+/config.status
+/configure
+/configure.ac
+/libtool
+/Makefile.fragments
+/Makefile.objects
+/run-tests.php
+/Makefile
+/autom4te.cache/
+/build/
+/modules/
